@@ -1,7 +1,7 @@
 # API Details
 Following are the REST API's and their Description:
 
-## Relationship
+## 1. Relationship
 1. Relationship API is a static API and doesn't require any session.
 2. URL is **http://localhost:5000/relationship**
 3. API Return Output in JSON format.
