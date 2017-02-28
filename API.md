@@ -13,5 +13,5 @@ Following are the REST API's and their Description:
 2. URL is **http://localhost:5000/:user/:password** Whereas :user and :password are the Parameters
 3. Output is in JSON format.
 4. This API checks the User in the DB and return the session Key.
-5. Output Format:
+5. Sample Output Format:
 {"user_Exist":"4QrcOUm6Wau+VuBX8g+IPg"}
