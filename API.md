@@ -15,3 +15,32 @@ Following are the REST API's and their Description:
 4. This API checks the User in the DB and return the session Key.
 5. Sample Output Format:
 {"user_Exist":"4QrcOUm6Wau+VuBX8g+IPg"}
+
+## 3. Add Family Profile
+API to add Family Member: **http://localhost:5000/family/kukreti.ashutosh@gmail.com/Foo&&Kukreti&M&12_06_2015&B+&3&40&&1**
+* kukreti.ashutosh@gmail.com is the username
+* Foo is the first name of the Family Member & is the Separator
+* Middle Name is Optional hence it is kept as blank.
+* Kukreti is the Last Name of the Family Member
+* M is the gender of the family Member
+* 12_06_2015 is the date of birth. 
+* To reduce the load on backend, Application must need to validate the format of the date of birth
+* User will only be able to enter the valid date, it should be checked at the front end.
+* B+ is the blood group
+* Weight is 3 (in KG)
+* 40 is the height is cm
+* From the Add family Member Family Screen, User can add the Family Member.
+*User needs to update all of the Details of the Family Member.
+API to Get the relationship ID of the Member: http://localhost:5000/relationship
+When the User clicks on Save button:
+If the age of the Member is greater than there must be few questions will be asked to the users.
+Questions are like true and false. And All the Questions will be asked in the one screen.
+And the results of the Asnwers will be send to the backend API and the asnwers are saved in the DB.
+If user cancels the screen then Profile will be created but it is deactivated in the Front End.
+When the Family Member is added in the Application, Back End API will return the certain set of information to the Application in  JSON format which includes the age of the Added Family Member:
+Value of Age will be returned as 1W, 2W, 3W (W stands for Weeks)
+If the age of member is less than one week then API will return in days.
+If the age of member is less than or equal to 2 Years and greater than 17 Weeks, API will return the age in months like 10M, 12M (M Stands for Months).
+There are certain age groups:
+19-26, 27-49, 50-59, 60-64, greater than 65 
+If the age belogs to this group, then application must send the String mentioned above. For Ex- if the age of the member is 21, it means to calculate the Current Schedule, it must send ‘19-26’ to the backend to get the current dew Vaccinations.
