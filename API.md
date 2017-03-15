@@ -50,3 +50,5 @@ API to get Family Member: **http://localhost:5000/family/kukreti.ashutosh@gmail.
 
 * kukreti.ashutosh@gmail.com is user
 * id is the user login ID
+* Only return value in JSON format if user session is valid.
+* Get the Relationship between User and Family
