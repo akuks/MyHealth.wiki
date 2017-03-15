@@ -1,14 +1,14 @@
 # API Details
 Following are the REST API's and their Description:
 
-## 1. Relationship
+## 1. Relationship API
 1. Relationship API is a static API and doesn't require any session.
 2. URL is **http://localhost:5000/relationship**
 3. API Return Output in JSON format.
 4. Output Format:
 {"Relation":{"Mother":{"relationship_id":"5","relationship_name":"Mother"},"Father":{"relationship_name":"Father","relationship_id":"4"},"Mother-In-Law":{"relationship_id":"6","relationship_name":"Mother-In-Law"},"Son":{"relationship_id":"1","relationship_name":"Son"},"Father-In-Law":{"relationship_name":"Father-In-Law","relationship_id":"7"},"Brother":{"relationship_id":"8","relationship_name":"Brother"},"Wife":{"relationship_name":"Wife","relationship_id":"10"},"Daughter":{"relationship_name":"Daughter","relationship_id":"3"},"Sister":{"relationship_id":"9","relationship_name":"Sister"}}}
 
-## 2. CheckUser
+## 2. CheckUser API
 1. CheckUser API is to check the existence of User in Database.
 2. URL is **http://localhost:5000/:user/:password** Whereas :user and :password are the Parameters
 3. Output is in JSON format.
@@ -16,7 +16,7 @@ Following are the REST API's and their Description:
 5. Sample Output Format:
 {"user_Exist":"4QrcOUm6Wau+VuBX8g+IPg"}
 
-## 3. Add Family Profile
+## 3. Add Family Profile API
 API to add Family Member: **http://localhost:5000/family/kukreti.ashutosh@gmail.com/Foo&&Kukreti&M&12_06_2015&B+&3&40&&1**
 * kukreti.ashutosh@gmail.com is the username
 * Foo is the first name of the Family Member & is the Separator
@@ -44,3 +44,9 @@ If the age of member is less than or equal to 2 Years and greater than 17 Weeks,
 There are certain age groups:
 19-26, 27-49, 50-59, 60-64, greater than 65 
 If the age belogs to this group, then application must send the String mentioned above. For Ex- if the age of the member is 21, it means to calculate the Current Schedule, it must send ‘19-26’ to the backend to get the current dew Vaccinations.
+
+## 4. Get Family Profile API
+API to get Family Member: **http://localhost:5000/family/kukreti.ashutosh@gmail.com/id**
+
+* kukreti.ashutosh@gmail.com is user
+* id is the user login ID
