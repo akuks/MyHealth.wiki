@@ -46,9 +46,17 @@ There are certain age groups:
 If the age belogs to this group, then application must send the String mentioned above. For Ex- if the age of the member is 21, it means to calculate the Current Schedule, it must send ‘19-26’ to the backend to get the current dew Vaccinations.
 
 ## 4. Get Family Profile API
-API to get Family Member: **http://localhost:5000/family/kukreti.ashutosh@gmail.com/id**
+API to get Family Member: **http://localhost:5000/family/xxxx@gmail.com/id**
 
 * kukreti.ashutosh@gmail.com is user
 * id is the user login ID
 * Only return value in JSON format if user session is valid.
 * Get the Relationship between User and Family
+
+## 5. Forgot Password API
+* This API will be used by User to reset the password.
+* URL **http://domain_name:5000/forgotpassword/:user/reset_password**
+* :user is the Username. While Querying the API replace :user with xxxx@yourmail.com
+* When this API is called, Verification code is generated and send the user's mail ID.
+* Output :
+{"fp_message":"New Password is sent to your registered Email ID.","verification_Code":9441}
