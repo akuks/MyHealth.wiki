@@ -75,8 +75,8 @@ API to get Family Member: **http://localhost:5000/family/xxxx@gmail.com/id**
 ## New User API
 
 * **Description**: API Will be used to create New User.
-* **URL:** http://localhost:5000/login/newuser/:user/:password
-    :user -> User Email ID
+* **URL:** http://localhost:5000/login/newuser/:user/:password    
+    :user -> User Email ID    
     :key: -> User's Password
 * Once the API is called, New User account is created and sends Verification Mail to user.
 
