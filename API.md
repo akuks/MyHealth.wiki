@@ -56,6 +56,7 @@ API to get Family Member: **http://localhost:5000/family/xxxx@gmail.com/id**
 ## 5. Forgot Password API
 * This API will be used by User to reset the password.
 * URL **http://domain_name:5000/forgotpassword/:user/reset_password**
+* Request Type : POST
 * :user is the Username. While Querying the API replace :user with xxxx@yourmail.com
 * When this API is called, Verification code is generated and send the user's mail ID.
 * Output :
@@ -65,6 +66,7 @@ API to get Family Member: **http://localhost:5000/family/xxxx@gmail.com/id**
 
 * Will be used to Update the Password.
 * URL ** http://localhost:5000/updatePassword/:user/:pass1/:pass2**
+* Request Type : POST
 * :user = users Mail ID
 * :pass1 and :pass2 are the passwords.
 * API Will only Proceed if both the passwords are same.
