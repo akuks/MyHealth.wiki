@@ -71,3 +71,12 @@ API to get Family Member: **http://localhost:5000/family/xxxx@gmail.com/id**
 * :pass1 and :pass2 are the passwords.
 * API Will only Proceed if both the passwords are same.
 * If Succesfull, will return a message "Password Updated Succesfully" Else Return 0.
+
+## New User API
+
+* **Description**: API Will be used to create New User.
+* **URL:** http://localhost:5000/login/newuser/:user/:password
+    :user -> User Email ID
+    :key: -> User's Password
+* Once the API is called, New User account is created and sends Verification Mail to user.
+
