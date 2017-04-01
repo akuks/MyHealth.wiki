@@ -40,7 +40,7 @@ If user cancels the screen then Profile will be created but it is deactivated in
 When the Family Member is added in the Application, Back End API will return the certain set of information to the Application in  JSON format which includes the age of the Added Family Member:
 Value of Age will be returned as 1W, 2W, 3W (W stands for Weeks)
 If the age of member is less than one week then API will return in days.
-If the age of member is less than or equal to 2 Years and greater than 17 Weeks, API will return the age in months like 10M, 12M (M Stands for Months).
+If the age of member is less than or equal to 2 Years API will return the age in months like 10M, 12M (M Stands for Months).
 There are certain age groups:
 19-26, 27-49, 50-59, 60-64, greater than 65 
 If the age belogs to this group, then application must send the String mentioned above. For Ex- if the age of the member is 21, it means to calculate the Current Schedule, it must send ‘19-26’ to the backend to get the current dew Vaccinations.
