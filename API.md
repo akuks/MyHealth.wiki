@@ -10,9 +10,9 @@ Following are the REST API's and their Description:
 
 ## 2. CheckUser API
 1. CheckUser API is to check the existence of User in Database.
-2. URL is **http://localhost:5000/:user/:password** Whereas :user and :password are the Parameters
-3. Output is in JSON format.
-4. This API checks the User in the DB and return the session Key.
+2. URL is **http://localhost:5000/:user/:password** Whereas user and: password are the Parameters
+3. The output is in JSON format.
+4. This API checks the User in the DB and return the Session Key.
 5. Sample Output Format:
 {"user_Exist":"4QrcOUm6Wau+VuBX8g+IPg"}
 
@@ -34,16 +34,16 @@ API to add Family Member: **http://localhost:5000/family/kukreti.ashutosh@gmail.
 API to Get the relationship ID of the Member: http://localhost:5000/relationship
 When the User clicks on Save button:
 If the age of the Member is greater than there must be few questions will be asked to the users.
-Questions are like true and false. And All the Questions will be asked in the one screen.
-And the results of the Asnwers will be send to the backend API and the asnwers are saved in the DB.
-If user cancels the screen then Profile will be created but it is deactivated in the Front End.
+Questions are like true and false. And All the Questions will be asked on the one screen.
+And the results of the Answers will be sent to the backend API and the answers are saved in the DB.
+If the user cancels the screen then Profile will be created but it is deactivated in the Front End.
 When the Family Member is added in the Application, Back End API will return the certain set of information to the Application in  JSON format which includes the age of the Added Family Member:
 Value of Age will be returned as 1W, 2W, 3W (W stands for Weeks)
-If the age of member is less than one week then API will return in days.
-If the age of member is less than or equal to 2 Years API will return the age in months like 10M, 12M (M Stands for Months).
+If the age of the member is less than one week then API will return in days.
+If the age of the member is less than or equal to 2 Years API will return the age in months like 10M, 12M (M Stands for Months).
 There are certain age groups:
 19-26, 27-49, 50-59, 60-64, greater than 65 
-If the age belogs to this group, then application must send the String mentioned above. For Ex- if the age of the member is 21, it means to calculate the Current Schedule, it must send ‘19-26’ to the backend to get the current dew Vaccinations.
+If the age belongs to this group, then the application must send the String mentioned above. For Ex- if the age of the member is 21, it means to calculate the Current Schedule, it must send ‘19-26’ to the backend to get the current dew Vaccinations.
 
 ## 4. Get Family Profile API
 API to get Family Member: **http://localhost:5000/family/xxxx@gmail.com/id**
@@ -56,27 +56,32 @@ API to get Family Member: **http://localhost:5000/family/xxxx@gmail.com/id**
 ## 5. Forgot Password API
 * This API will be used by User to reset the password.
 * URL **http://domain_name:5000/forgotpassword/:user/reset_password**
-* Request Type : POST
-* :user is the Username. While Querying the API replace :user with xxxx@yourmail.com
-* When this API is called, Verification code is generated and send the user's mail ID.
-* Output :
+* Request Type: POST
+* : user is the Username. While Querying the API replace :user with xxxx@yourmail.com
+* When this API is called, the Verification code is generated and send the user's mail ID.
+* Output:
 {"fp_message":"New Password is sent to your registered Email ID.","verification_Code":9441}
 
 ## 6. Update Password API
 
 * Will be used to Update the Password.
 * URL ** http://localhost:5000/updatePassword/:user/:pass1/:pass2**
-* Request Type : POST
+* Request Type: POST
 * :user = users Mail ID
 * :pass1 and :pass2 are the passwords.
 * API Will only Proceed if both the passwords are same.
-* If Succesfull, will return a message "Password Updated Succesfully" Else Return 0.
+* If Successful, will return a message "Password Updated Successfully" Else Return 0.
 
 ## New User API
 
 * **Description**: API Will be used to create New User.
 * **URL:** http://localhost:5000/login/newuser/:user/:password    
-    :user -> User Email ID    
+    :User -> User Email ID    
     :key: -> User's Password
 * Once the API is called, New User account is created and sends Verification Mail to user.
 
+## Get User Profile API
+
+* **Description**: This will get the user profile details from the database.
+* **URL**: http://localhost:5000/vCare/userProfile/:user
+   :User -> Email ID of the User
