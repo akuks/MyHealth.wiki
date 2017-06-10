@@ -29,8 +29,8 @@ API to add Family Member: **http://localhost:5000/family/kukreti.ashutosh@gmail.
 * B+ is the blood group
 * Weight is 3 (in KG)
 * 40 is the height is cm
-* From the Add family Member Family Screen, User can add the Family Member.
-*User needs to update all of the Details of the Family Member.
+* From Add family Member Screen, User can add the Family Member.
+* User needs to update all the Details of the Family Member.
 API to Get the relationship ID of the Member: http://localhost:5000/relationship
 When the User clicks on Save button:
 If the age of the Member is greater than there must be few questions will be asked to the users.
@@ -50,11 +50,10 @@ API to get Family Member: **http://localhost:5000/family/xxxx@gmail.com/id**
 
 * kukreti.ashutosh@gmail.com is user
 * id is the user login ID
-* Only return value in JSON format if user session is valid.
+* Only return value in JSON format if the user session is valid.
 * Get the Relationship between User and Family
 
-## 5. Forgot Password API
-* This API will be used by User to reset the password.
+`* This API will be used by User to reset the password.
 * URL **http://domain_name:5000/forgotpassword/:user/reset_password**
 * Request Type: POST
 * : user is the Username. While Querying the API replace :user with xxxx@yourmail.com
@@ -78,7 +77,7 @@ API to get Family Member: **http://localhost:5000/family/xxxx@gmail.com/id**
 * **URL:** http://localhost:5000/login/newuser/:user/:password    
     :User -> User Email ID    
     :key: -> User's Password
-* Once the API is called, New User account is created and sends Verification Mail to user.
+* Once the API is called, New User account is created and sends Verification Mail to the user.
 
 ## Get User Profile API
 
