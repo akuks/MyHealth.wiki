@@ -56,7 +56,7 @@ API to get Family Member: **http://localhost:5000/family/xxxx@gmail.com/id**
 `* This API will be used by User to reset the password.
 * URL **http://domain_name:5000/forgotpassword/:user/reset_password**
 * Request Type: POST
-* : user is the Username. While Querying the API replace :user with xxxx@yourmail.com
+* :user is the Username. While Querying the API replace :user with xxxx@yourmail.com
 * When this API is called, the Verification code is generated and send the user's mail ID.
 * Output:
 {"fp_message":"New Password is sent to your registered Email ID.","verification_Code":9441}
@@ -84,3 +84,11 @@ API to get Family Member: **http://localhost:5000/family/xxxx@gmail.com/id**
 * **Description**: This will get the user profile details from the database.
 * **URL**: http://localhost:5000/vCare/userProfile/:user
    :User -> Email ID of the User
+
+## Update Password in DB
+* **Description**: API will update the User Password
+* **URL:** http://localhost:5000/updatePassword/:user/:code/:pass1/:pass2
+    Request Type: Post
+    :user -> User Email ID
+    :pass1 -> Password Entered By User
+    :pass2 -> Password Confirmatio By User 
