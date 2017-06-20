@@ -91,4 +91,4 @@ API to get Family Member: **http://localhost:5000/family/xxxx@gmail.com/id**
     Request Type: Post
     :user -> User Email ID
     :pass1 -> Password Entered By User
-    :pass2 -> Password Confirmatio By User 
+    :pass2 -> Password Confirmation By User 
