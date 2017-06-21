@@ -88,7 +88,12 @@ API to get Family Member: **http://localhost:5000/family/xxxx@gmail.com/id**
 ## Update Password in DB
 * **Description**: API will update the User Password
 * **URL:** http://localhost:5000/updatePassword/:user/:code/:pass1/:pass2
-    Request Type: Post
+     Request Type: Post
     :user -> User Email ID
     :pass1 -> Password Entered By User
     :pass2 -> Password Confirmation By User 
+## Update User Profile
+* **Description**: API will update the user profile
+* **URL** http://localhost:5000/vCare/updateUserProfile/:user/:values
+   :user -> User Email ID
+   :values -> Array of values to be updated.
