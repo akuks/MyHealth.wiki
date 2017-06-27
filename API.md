@@ -97,3 +97,9 @@ API to get Family Member: **http://localhost:5000/family/xxxx@gmail.com/id**
 * **URL** http://localhost:5000/vCare/updateUserProfile/:user/:values
    :user -> User Email ID
    :values -> Array of values to be updated.
+
+## Get Details of all the Family Members for Particular User
+
+* **Description**: API will return the details of all the family members for particular User.
+* **URL** http://localhost:5000/family/members/username
+* Request Type is Get.
