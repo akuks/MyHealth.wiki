@@ -103,3 +103,14 @@ API to get Family Member: **http://localhost:5000/family/xxxx@gmail.com/id**
 * **Description**: API will return the details of all the family members for particular User.
 * **URL** http://localhost:5000/family/allmember/username
 * Request Type is Get.
+* 1. First Columns is family_profile_id
+  2. Second Columns is first_name
+  3. The third Column is middle_name 
+  4. The fourth Column is last_name
+  5. Fifth Column is dob.
+  6. Sixth Column is gender
+  7. The Seventh Column is blood_group
+  8. Eighth Column is weight
+  9. Ninth Column is height 
+  10. The Ninth Column is aadhar_card
+  11. Eleventh Column is age
