@@ -101,5 +101,5 @@ API to get Family Member: **http://localhost:5000/family/xxxx@gmail.com/id**
 ## Get Details of all the Family Members for Particular User
 
 * **Description**: API will return the details of all the family members for particular User.
-* **URL** http://localhost:5000/family/members/username
+* **URL** http://localhost:5000/family/allmember/username
 * Request Type is Get.
