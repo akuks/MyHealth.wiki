@@ -113,4 +113,14 @@ API to get Family Member: **http://localhost:5000/family/xxxx@gmail.com/id**
   8. Eighth Column is weight
   9. Ninth Column is height 
   10. The Ninth Column is aadhar_card
-  11. Eleventh Column is age
+  11. The eleventh Column is age
+
+## Reset User Password
+* **Description**: API will Send Verification Code to registered Email ID.
+* **URL** http://localhost:5000/forgotpassword/:user/reset_password
+* Request Type is Post.
+* user --> username
+* Second Step is to update the User Password in the database
+* *Description**: API will Reset the Password.
+* **URL** http://localhost:5000/updatePassword/:user/:code/:pass1/:pass2
+* Request Type is Post.
