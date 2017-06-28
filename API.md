@@ -61,16 +61,6 @@ API to get Family Member: **http://localhost:5000/family/xxxx@gmail.com/id**
 * Output:
 {"fp_message":"New Password is sent to your registered Email ID.","verification_Code":9441}
 
-## 6. Update Password API
-
-* Will be used to Update the Password.
-* URL ** http://localhost:5000/updatePassword/:user/:pass1/:pass2**
-* Request Type: POST
-* :user = users Mail ID
-* :pass1 and :pass2 are the passwords.
-* API Will only Proceed if both the passwords are same.
-* If Successful, will return a message "Password Updated Successfully" Else Return 0.
-
 ## New User API
 
 * **Description**: API Will be used to create New User.
