@@ -114,3 +114,12 @@ API to get Family Member: **http://localhost:5000/family/xxxx@gmail.com/id**
 * *Description**: API will Reset the Password.
 * **URL** http://localhost:5000/updatePassword/:user/:code/:pass1/:pass2
 * Request Type is Post.
+
+## QuestionSubmit API
+* **Description**: API will submit the Question from the User
+* **URL** http://localhost:5000/:user/:SessionID/:memberId/:values
+* Request Type --> POST
+* user -> username
+* SessionID -> Login Session ID
+* memberID -> Family Member ID
+* values -> 1&2&0&1&1&0
