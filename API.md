@@ -17,7 +17,7 @@ Following are the REST API's and their Description:
 {"user_Exist":"4QrcOUm6Wau+VuBX8g+IPg"}
 
 ## 3. Add Family Profile API
-API to add Family Member: **http://localhost:5000/family/kukreti.ashutosh@gmail.com/Foo&&Kukreti&M&12_06_2015&B+&3&40&&1**
+API to add Family Member: **http://localhost:5000/family/kukreti.ashutosh@gmail.com/Foo&&Kukreti&M&2015-04-25&B+&3&40&&1**
 * kukreti.ashutosh@gmail.com is the username
 * Foo is the first name of the Family Member & is the Separator
 * Middle Name is Optional hence it is kept as blank.
