@@ -23,7 +23,7 @@ API to add Family Member: **http://localhost:5000/family/kukreti.ashutosh@gmail.
 * Middle Name is Optional hence it is kept as blank.
 * Kukreti is the Last Name of the Family Member
 * M is the gender of the family Member
-* 12_06_2015 is the date of birth. 
+* 2015-04-25 is the date of birth. 
 * To reduce the load on backend, Application must need to validate the format of the date of birth
 * User will only be able to enter the valid date, it should be checked at the front end.
 * B+ is the blood group
