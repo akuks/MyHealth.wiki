@@ -135,6 +135,6 @@ API to get Family Member: **http://localhost:5000/family/xxxx@gmail.com/id**
 * :type     --> vaccination or growth    
 *               development              
 * :value    --> 0,1 or 2                 
-* #               0 -> Disable             
-* #               1 -> Enable              
-* #               2 -> Not Applicable      
+*                0 -> Disable             
+*                1 -> Enable              
+*                2 -> Not Applicable      
