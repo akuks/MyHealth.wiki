@@ -128,13 +128,13 @@ API to get Family Member: **http://localhost:5000/family/xxxx@gmail.com/id**
 * ** Description**: API will enable the Features for the Family Member ID
 * **URL** : http://localhost:5000/vCare/enableVCSchedule/:user/:session/:type/:memberid/:value'
 * Request Type : POST
-* # Enable Vaccination Schedule for Member 
-* # :user     --> User Name (Email ID)     
-* # :session  --> Session ID of the User   
-* # :memberid --> Family Member ID         
-* # :type     --> vaccination or growth    
-* #               development              
-* # :value    --> 0,1 or 2                 
+* Enable Vaccination Schedule for Member 
+* :user     --> User Name (Email ID)     
+* :session  --> Session ID of the User   
+* :memberid --> Family Member ID         
+* :type     --> vaccination or growth    
+*               development              
+* :value    --> 0,1 or 2                 
 * #               0 -> Disable             
 * #               1 -> Enable              
 * #               2 -> Not Applicable      
